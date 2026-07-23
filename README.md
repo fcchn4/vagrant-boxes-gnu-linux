@@ -1,10 +1,12 @@
-# Debian GNU/Linux 13 (Trixie) Vagrant Base Box
+# Vagrant Base Box
 
-Base Box de Vagrant para VirtualBox basada en Debian GNU/Linux 13 (Trixie).
+Base Box de Vagrant para VirtualBox basada en sistemas operativos GNU/Linux.
+
+Documentación en español.
 
 ## Características
 
-- Debian GNU/Linux 13 (Trixie)
+- Debian GNU/Linux 13 (Trixie) - Primer Box
 - Arquitectura: amd64
 - Provider: VirtualBox
 - Usuario **vagrant**
@@ -377,6 +379,11 @@ lsmod | grep vbox
 Todos los comandos anteriores deben ejecutarse correctamente.
 
 ---
+
+# Referencias
+
+- [Vagrant Boxes Base](https://developer.hashicorp.com/vagrant/docs/boxes/base)
+- [VirtualBox Provider Boxes](https://developer.hashicorp.com/vagrant/docs/providers/virtualbox/boxes)
 
 # Licencia
 
