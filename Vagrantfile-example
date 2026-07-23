@@ -1,0 +1,15 @@
+Vagrant.configure("2") do |config|
+  config.vm.box = "xn-debian/trixie64"
+  config.vm.box_check_update = false
+  config.ssh.forward_agent = true
+  config.vm.hostname = "basebox"
+
+  config.vm.provider "virtualbox" do |vb|
+    vb.name = "debian-box"
+    vb.memory = 2048
+    vb.cpus = 2
+    vb.gui = false
+  end
+
+  config.vm.post_up_message = "Welcome to your Debian 13 (Trixie) Vagrant box!"
+end
